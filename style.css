@@ -1,0 +1,37 @@
+ /* Custom styles for the theme toggle and message box */
+      :root {
+         --bg-color: #f7f9fb;
+         --text-color: #1a202c;
+         --card-bg: #ffffff;
+      }
+
+      .dark {
+         --bg-color: #1a202c;
+         --text-color: #f7f9fb;
+         --card-bg: #2d3748;
+      }
+
+      body {
+         background-color: var(--bg-color);
+         color: var(--text-color);
+         transition: background-color 0.3s ease, color 0.3s ease;
+         font-family: 'Inter', sans-serif;
+      }
+
+      .message-box {
+         position: fixed;
+         top: 2rem;
+         left: 50%;
+         transform: translateX(-50%);
+         padding: 1rem 2rem;
+         border-radius: 0.75rem;
+         z-index: 1000;
+         opacity: 0;
+         visibility: hidden;
+         transition: opacity 0.3s ease, visibility 0.3s ease;
+      }
+
+      .message-box.show {
+         opacity: 1;
+         visibility: visible;
+      }
